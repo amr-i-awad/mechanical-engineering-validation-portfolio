@@ -1,6 +1,6 @@
 # Amr Awad — Mechanical Engineering Portfolio
 
-Mechanical Engineering graduate portfolio focused on **mechanical design, parametric CAD, manufacturing-oriented evaluation, FEA validation, thermal analysis, and engineering documentation**.
+Mechanical Engineering graduate portfolio focused on **mechanical design, parametric CAD, manufacturing-oriented evaluation, static FEA validation, and engineering documentation**.
 
 Current career positioning: **Mechanical Design / CAD is the primary lane, HVAC / MEP is a verified secondary lane, and FEA / validation provides supporting engineering evidence.**
 
@@ -60,27 +60,13 @@ Amr has separately performed hands-on Static Structural FEA work in ANSYS involv
 
 [Open project →](projects/03-static-fea-ground-truth/)
 
-### 5. Thermal FEA Ground-Truth Benchmark
-
-![Thermal validation](assets/thermal_validation.png)
-
-A thermal benchmark comparing a transparent numerical finite-element model with a closed-form analytical fin solution and energy-balance checks.
-
-The documented numerical benchmark reports **0.0012% tip-temperature error** and **0.0015% heat-flow error**.
-
-**Important:** these accuracy values belong to the documented numerical benchmark. They should not be presented as ANSYS result errors unless corresponding ANSYS result artifacts establish that connection.
-
-Amr's hands-on Thermal FEA experience in ANSYS is separate from these benchmark-specific numerical values.
-
-[Open project →](projects/04-thermal-fea-ground-truth/)
-
 ## Supporting Engineering Artifact
 
 ### Automated Engineering Evaluation Harness
 
 ![Evaluation score](assets/evaluation_score.png)
 
-A deterministic Python-based evaluation pipeline that consumes validation outputs from the CAD, static-FEA, and thermal benchmarks and produces configurable PASS/FAIL decisions and structured reports.
+A deterministic Python-based evaluation pipeline that consumes validation outputs from the CAD and static-FEA benchmarks and produces configurable PASS/FAIL decisions and structured reports.
 
 **Ownership note:** This artifact was developed **with external assistance**. It is retained as supporting context for the validation portfolio, but it should not be used by itself as evidence that Amr independently designed and implemented the complete Python evaluation infrastructure.
 
@@ -99,7 +85,7 @@ The Parametric CAD Validation Benchmark is separate and was personally authored 
 - **Manufacturing-oriented evaluation:** sheet-metal DFM reasoning, manufacturing metadata checks, configurable evaluation criteria, drawing/BOM completeness checks, and documented process limitations
 - **Python / AI-assisted engineering workflows:** personally validated Python-based engineering evaluation, structured JSON inputs/outputs, deterministic PASS/FAIL logic, regression testing, and technical review of AI-assisted implementation
 - **HVAC / MEP:** manual heating-load calculations, Carrier HAP comparison using a 1,373 W design-load reference, and verified graduation-project HVAC/mechanical analysis contribution
-- **Engineering analysis:** Static Structural FEA, Thermal FEA, mesh-convergence reasoning, analytical comparison, equilibrium checks, and energy-balance checks
+- **Engineering analysis:** Static Structural FEA, mesh-convergence reasoning, analytical comparison, and equilibrium checks
 - **Engineering documentation:** calculations, BOMs, CAD deliverables, drawings, validation outputs, design limitations, and reproducible project organization
 
 ## Repository Map
@@ -109,7 +95,6 @@ projects/
   01-engineering-evaluation-harness/
   02-parametric-cad-validation/
   03-static-fea-ground-truth/
-  04-thermal-fea-ground-truth/
   05-compact-scissor-lift/
   06-cad-manufacturing-evaluation/
 assets/
